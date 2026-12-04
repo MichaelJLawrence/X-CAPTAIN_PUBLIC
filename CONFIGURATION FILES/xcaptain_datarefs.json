@@ -1,0 +1,133 @@
+[
+  {
+    "name": "latitude",
+    "ref": "sim/flightmodel/position/latitude",
+    "type": 6,
+    "dataref_type": "dataref",
+    "validated": true,
+    "value": null  },  
+  {
+    "name": "longitude",
+    "ref": "sim/flightmodel/position/longitude",
+    "type": 6,
+    "dataref_type": "dataref",
+    "validated": true,
+    "value": null  },  
+  {
+    "name": "zulu_sec",
+    "ref": "sim/time/zulu_time_sec",
+    "type": 2,
+    "dataref_type": "dataref",
+    "validated": true,
+    "value": null  },  
+  {
+    "name": "local_sec",
+    "ref": "sim/time/local_time_sec",
+    "type": 2,
+    "dataref_type": "dataref",
+    "validated": true,
+    "value": null  },  
+  {
+    "name": "local_days",
+    "ref": "sim/time/local_date_days",
+    "type": 1,
+    "dataref_type": "dataref",
+    "validated": true,
+    "value": null  },  
+  {
+    "name": "parking_brake",
+    "ref": "sim/flightmodel/controls/parkbrake_toggle",
+    "type": "command",
+    "dataref_type": "execute",
+    "value": null  },  
+  {
+    "name": "parking_brake_status",
+    "ref": "sim/cockpit2/controls/parking_brake_ratio",
+    "type": 0,
+    "dataref_type": "dataref",
+    "validated": false,
+    "value": null  },  
+  {
+    "name": "calculated_fuel",
+    "ref": "B742/INT_load/calculated_fuel",
+    "type": 2,
+    "dataref_type": "dataref",
+    "validated": true,
+    "value": null  },  
+  {
+    "name": "chocks",
+    "ref": "B742/INT_PA/set_gear_chokes",
+    "type": 0,
+    "dataref_type": "dataref",
+    "validated": false,
+    "value": null  },  
+  {
+    "name": "pause",
+    "ref": "sim/operation/pause_toggle",
+    "type": "command",
+    "dataref_type": "execute",
+    "value": null  },  
+  {
+    "name": "groundspeed",
+    "ref": "sim/flightmodel/position/groundspeed",
+    "type": 2,
+    "dataref_type": "dataref",
+    "validated": true,
+    "value": null  },  
+  {
+    "name": "on_ground",
+    "ref": "sim/flightmodel/failures/onground_all",
+    "type": 1,
+    "dataref_type": "dataref",
+    "validated": true,
+    "value": null  },  
+  {
+    "name": "battery_switch",
+    "ref": "B742/ELEC/battery_sw",
+    "type": 0,
+    "dataref_type": "dataref",
+    "validated": false,
+    "value": null  },  
+  {
+	  "name": "GPU_request",
+    "ref": "B742/INT_PA/connect_gpu",
+    "type": 0,
+    "datref_type": "dataref",
+    "validated": false,
+    "value": null  },  
+  {
+    "name": "aux_power_1",
+    "ref": "B742/FE_lamps/AUX_AC_conn_1",
+    "dateref_type": "dataref",
+    "validated": false,
+    "value": null  },  
+  {
+    "name": "seatbelt_sign",
+    "ref": "B742/OVHD/fasten_belts",
+    "type": 0,
+    "dataref_type": "dataref",
+    "validated": false,
+    "value": null  },  
+  {
+    "name": "radar_altimeter",
+    "ref": "sim/cockpit2/gauges/indicators/radio_altimeter_height_ft_pilot",
+    "type": 0,
+    "dataref_type": "dataref",
+    "validated": false,
+    "value": null  },  
+  {
+    "name": "engine_n2",
+    "ref": "sim/flightmodel/engine/ENGN_N2_",
+    "type": 0,
+    "dataref_type": "dataref",
+    "validated": false,
+    "value": null  },  
+  {
+    "name": "cancel_fueling",
+    "ref":"B742/command/EFB/Fuel/cancel_call",
+    "type": "command",
+    "dataref_type": "execute",
+    "validated": false,
+    "value": null
+  }   
+]
